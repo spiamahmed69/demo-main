@@ -1,0 +1,43 @@
+/* Responsive rules for SP Siam Ahmed — All Websites.
+   Breakpoints: 960px, 640px, 400px. No horizontal overflow at 320px. */
+
+@media (max-width: 960px) {
+  .cards { grid-template-columns: repeat(2, 1fr); }
+  .feature-grid { grid-template-columns: 1fr; }
+  .dev-intro { padding: 24px; }
+}
+
+@media (max-width: 720px) {
+  .nav-toggle { display: block; }
+  .main-nav {
+    display: none; width: 100%; flex-direction: column; gap: 2px;
+    padding: 8px 0 4px;
+  }
+  .main-nav.open { display: flex; }
+  .main-nav a { padding: 10px 12px; }
+  .header-inner { flex-wrap: wrap; }
+  .brand { flex: 1 1 auto; }
+}
+
+@media (max-width: 640px) {
+  .cards { grid-template-columns: 1fr; }
+  .hero { padding: 40px 0 28px; }
+  .hero p.lede { font-size: 16.5px; }
+  .stats li { flex: 1 1 44%; min-width: 0; padding: 12px 14px; }
+  .stats .num { font-size: 26px; }
+  .toolbar { position: static; }
+  .group-head h2 { font-size: 22px; }
+  .dev-intro { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .dev-avatar { width: 76px; height: 76px; flex-basis: 76px; font-size: 32px; }
+  .footer-grid { flex-direction: column; gap: 24px; }
+  .steps li { padding-left: 48px; }
+}
+
+@media (max-width: 400px) {
+  .wrap { padding: 0 14px; }
+  .brand-name { font-size: 18px; }
+  .brand-sub { font-size: 11.5px; }
+  .chip { font-size: 13px; padding: 6px 11px; }
+  .card { padding: 15px; }
+  .stats li { flex-basis: 100%; }
+}
